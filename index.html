@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Conf 2025</title>
+  <link rel="stylesheet" href="ticket.css" />
+</head>
+<body>
+
+    <div class="back">
+     <div class="circle">
+      <img src="assets/images/pattern-circle.svg" alt="">
+    </div>
+
+     <div class="circle2">
+      <img src="assets/images/pattern-circle.svg" alt="">
+    </div>
+
+     <div class="linetop">
+      <img src="assets/images/pattern-squiggly-line-top.svg" alt="">
+    </div>
+
+ <div class="linebottom">
+      <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" alt="">
+    </div>
+
+
+    <div class="lines">
+      <img src="assets/images/pattern-lines.svg" alt="">
+    </div>
+  <div class="container">
+    <header>
+        <img src="assets/images/logo-full.svg"alt="Coding Conf Logo" class="logo" />
+      <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+      <p>Secure your spot at next year's biggest coding conference.</p>
+    </header>
+
+    <form id="ticketForm">
+       <div class="form-group">
+<label>Full Name</label>
+      <div class="upload-box" id="uploadBox">
+
+        <input type="file" id="avatarInput" accept="image/png, image/jpeg" hidden />
+        <div class="upload-content" id="uploadContent">
+          <img src="assets/images/icon-upload.svg" alt="upload icon" class="upload-icon" />
+          <p>Drag and drop or click to upload</p>
+        </div>
+
+      </div>
+       <p class="hint">Upload your photo (JPG or PNG, max size: 500KB).</p>
+        <p class="error" id="fileError"></p>
+   </div>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter your name" />
+        <p class="error" id="nameError"></p>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="example@email.com" />
+        <p class="error" id="emailError"></p>
+      </div>
+
+      <div class="form-group">
+        <label>GitHub Username</label>
+        <input type="text" id="github" placeholder="@yourusername" />
+        <p class="error" id="githubError"></p>
+      </div>
+
+      <button type="submit" class="submit-btn">Generate My Ticket</button>
+    </form>
+  </div>
+
+  <script src="try.js"></script>
+</body>
+</html>
+
+  <script src="ticket.js"></script>
+
+  <!-- Form ends -->
+
+
+
+  <!-- Generated tickets starts -->
+
+  <!--Congrats,  Full Name ! Your ticket is ready.
+
+  We've emailed your ticket to  Email Address and will send updates in the run up to the event.
+
+  Coding Conf
+  Jan 31, 2025 / Austin, TX-->
+
+  <!-- Generated tickets ends -->
+
+  <!--<div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">May Mous</a>. -->
+
+</body>
+
+</html>

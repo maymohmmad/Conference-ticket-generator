@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Ticket | Coding Conf 2025</title>
+  <link rel="stylesheet" href="ticket.css" />
+</head>
+<body>
+
+
+
+    
+    <div class="back">
+     <div class="circle">
+      <img src="assets/images/pattern-circle.svg" alt="">
+    </div>
+
+     <div class="circle2">
+      <img src="assets/images/pattern-circle.svg" alt="">
+    </div>
+
+     <div class="linetop">
+      <img src="assets/images/pattern-squiggly-line-top.svg" alt="">
+    </div>
+
+ <div class="linebottom">
+      <img src="assets/images/pattern-squiggly-line-bottom-desktop.svg" alt="">
+    </div>
+
+
+    <div class="lines">
+      <img src="assets/images/pattern-lines.svg" alt="">
+    </div>
+
+
+
+  <div class="ticket-container">
+    <header>
+        <img src="assets/images/logo-full.svg"alt="Coding Conf Logo" class="logo" />
+    </header>
+
+    <main>
+      <h2 id="congratsText">Congrats!</h2>
+      <p id="emailMessage"></p>
+
+      <div class="ticket-card">
+        <div class="ticket-left">
+              <img src="assets/images/logo-full.svg"alt="Conf Logo" class="ticket-logo" />
+          
+          <p class="event-date">Jan 31, 2025 / Austin, TX</p>
+
+          <div class="profile">
+            <img id="avatarImg" src="" alt="Avatar" class="avatar" />
+            <div>
+              <p id="fullNameDisplay" class="user-name"></p>
+              <p id="githubDisplay" class="user-handle"></p>
+            </div>
+          </div>
+        </div>
+        <div class="ticket-divider"></div>
+        <div class="ticket-right">
+          <p class="ticket-number">#070609</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // استرجاع البيانات من localStorage
+    const data = JSON.parse(localStorage.getItem("ticketData"));
+    if (!data) {
+      window.location.href = "index.html";
+    } else {
+      document.getElementById("congratsText").innerHTML = 
+        `Congrats, <span class="highlight">${data.name}</span>!<br>Your ticket is ready.`;
+
+      document.getElementById("emailMessage").innerHTML = 
+        `We've emailed your ticket to <br> <span class="highlight">${data.email}</span> and will send updates in <br>the run up to the event.`;
+
+      document.getElementById("avatarImg").src = data.avatarData;
+      document.getElementById("fullNameDisplay").textContent = data.name;
+      document.getElementById("githubDisplay").textContent = data.github;
+      
+    }
+  </script>
+</body>
+</html>
